@@ -898,7 +898,7 @@ export default function UltimateApp() {
 
   const fetchTransactions = async () => {
     try {
-      const res = await fetch('http://localhost:5001/api/generate-transactions', {
+      const res = await fetch('http://localhost:5000/api/generate-transactions', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ count: 20 }),
@@ -912,7 +912,7 @@ export default function UltimateApp() {
 
   const fetchMetrics = async () => {
     try {
-      const res = await fetch('http://localhost:5001/api/metrics');
+      const res = await fetch('http://localhost:5000/api/metrics');
       const data = await res.json();
       setMetrics(data);
     } catch {
@@ -926,7 +926,7 @@ export default function UltimateApp() {
     setResult(null);
 
     try {
-      const res = await fetch('http://localhost:5001/api/detect-fraud', {
+      const res = await fetch('http://localhost:5000/api/detect-fraud', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),

@@ -626,4 +626,4 @@ def calculate_distance():
 
 if __name__ == '__main__':
     logger.info("🛡️ Starting ULTIMATE Fraud Detection Backend...")
-    app.run(debug=True, port=5000, host='0.0.0.0')
+    app.run(debug=False, port=5000, host='127.0.0.1')
